@@ -675,6 +675,7 @@ export interface Dataset extends EntityBase {
   hasCurrentnessAnnotation?: Partial<Annotation>; // @deprecated Use qualityAnnotations instead.
   sample?: Distribution[];
   applicableLegislation?: LegalResource[];
+  referenceDataApplicableLegislation?: LegalResource[];
   legalBasisForRestriction?: LegalBasis[];
   legalBasisForProcessing?: LegalBasis[];
   legalBasisForAccess?: LegalBasis[];
