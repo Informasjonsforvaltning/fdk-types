@@ -23,6 +23,7 @@ export interface SearchObject {
   losTheme?: LosNode[];
   organization?: Organization;
   provenance?: ReferenceDataCode;
+  wasGeneratedBy?: ReferenceDataCode[];
   searchType: EntityType;
   specializedType?: SpecializedDatasetType | SpecializedEventType;
   spatial?: ReferenceDataCode[];
@@ -660,6 +661,7 @@ export interface Dataset extends EntityBase {
   accessRights?: AccessRights;
   accrualPeriodicity?: AccrualPeriodicity;
   provenance?: Provenance;
+  wasGeneratedBy?: ReferenceDataCode[];
   harvest: Partial<Harvest>;
   contactPoint: Partial<ContactPoint>[];
   spatial?: SpatialRestriction[];
