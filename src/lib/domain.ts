@@ -32,6 +32,7 @@ export interface SearchObject {
   isAuthoritative?: boolean;
   dcatProfiles?: string[];
   datasetType?: ReferenceDataCode[];
+  conceptStatus?: Partial<TextLanguage>;
 }
 
 interface Catalog {
